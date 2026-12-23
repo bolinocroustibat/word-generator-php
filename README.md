@@ -1,5 +1,8 @@
 # Word Generator
 
+> [!WARNING]
+> This project is no longer maintained. It has been superseded by [word-generator](https://github.com/bolinocroustibat/word-generator), a full rewrite in Python.
+
 Generates random words that don't exist in the dictionnary, but look and sound like them!
 - in English
 - in French
